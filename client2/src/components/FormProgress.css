@@ -1,0 +1,103 @@
+.form-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem 0;
+  padding: 0 1rem;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+}
+
+.step-indicator {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.step-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.step-connector {
+  position: absolute;
+  top: 16px;
+  right: calc(-50% + 16px);
+  width: 100%;
+  height: 2px;
+  background-color: #e5e7eb;
+  z-index: -1;
+}
+
+/* Current step */
+.progress-step.current .step-indicator {
+  background-color: #60a5fa;
+  color: white;
+}
+
+.progress-step.current .step-label {
+  color: #2563eb;
+  font-weight: 500;
+}
+
+/* Completed step */
+.progress-step.completed .step-indicator {
+  background-color: #34d399;
+  color: white;
+}
+
+.progress-step.completed .step-label {
+  color: #059669;
+}
+
+.progress-step.completed .step-connector {
+  background-color: #34d399;
+}
+
+.check-icon {
+  stroke-width: 3;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .step-indicator {
+    background-color: #374151;
+    color: #9ca3af;
+  }
+
+  .step-label {
+    color: #9ca3af;
+  }
+
+  .step-connector {
+    background-color: #374151;
+  }
+
+  .progress-step.current .step-indicator {
+    background-color: #3b82f6;
+  }
+
+  .progress-step.current .step-label {
+    color: #60a5fa;
+  }
+
+  .progress-step.completed .step-connector {
+    background-color: #059669;
+  }
+}

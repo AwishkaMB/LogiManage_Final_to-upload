@@ -1,0 +1,31 @@
+.theme-toggle {
+  background: transparent;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 0.375rem;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4b5563;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: #1d4ed8;
+}
+
+.theme-icon {
+  font-size: 1.25rem;
+}
+
+/* Dark mode styles */
+.dark-mode .theme-toggle {
+  color: #d1d5db;
+}
+
+.dark-mode .theme-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #60a5fa;
+}

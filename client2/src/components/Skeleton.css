@@ -1,0 +1,100 @@
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-content,
+.skeleton-card-header,
+.skeleton-line,
+.skeleton-input,
+.skeleton-button {
+  background: linear-gradient(90deg, 
+    #f0f0f0 25%, 
+    #e0e0e0 50%, 
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+/* Table Skeleton */
+.skeleton-row {
+  height: 48px;
+}
+
+.skeleton-cell {
+  padding: 8px;
+}
+
+.skeleton-content {
+  height: 20px;
+  width: 100%;
+}
+
+/* Card Skeleton */
+.skeleton-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.skeleton-card-header {
+  height: 24px;
+  width: 60%;
+  margin-bottom: 16px;
+}
+
+.skeleton-line {
+  height: 16px;
+  margin-bottom: 12px;
+}
+
+.skeleton-line:nth-child(2) {
+  width: 80%;
+}
+
+.skeleton-line:nth-child(3) {
+  width: 60%;
+}
+
+/* Form Skeleton */
+.skeleton-form {
+  max-width: 400px;
+  padding: 16px;
+}
+
+.skeleton-input {
+  height: 40px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.skeleton-button {
+  height: 40px;
+  width: 120px;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .skeleton-content,
+  .skeleton-card-header,
+  .skeleton-line,
+  .skeleton-input,
+  .skeleton-button {
+    background: linear-gradient(90deg, 
+      #2d3748 25%, 
+      #374151 50%, 
+      #2d3748 75%
+    );
+  }
+
+  .skeleton-card {
+    border-color: #374151;
+  }
+}
